@@ -5,13 +5,13 @@ This page hosts the legal documents for the Tripop mobile game.
 
 ## 🇹🇷 Türkçe
 
-- [Gizlilik Politikası](privacy-tr.md)
-- [Kullanım Şartları](terms-tr.md)
+- [Gizlilik Politikası](privacy-tr/)
+- [Kullanım Şartları](terms-tr/)
 
 ## 🇬🇧 English
 
-- [Privacy Policy](privacy-en.md)
-- [Terms of Service](terms-en.md)
+- [Privacy Policy](privacy-en/)
+- [Terms of Service](terms-en/)
 
 ---
 
